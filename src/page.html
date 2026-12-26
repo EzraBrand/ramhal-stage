@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ma'aseh Shimshon on the stage: Act 3, scenes 6–7</title>
+<meta name="description" content="The prison and the death of Samson, from Moses Ḥayyim Luzzatto's Hebrew play, on a paper theatre, in Hebrew and English.">
+<link rel="icon" href="data:,">
+<style>
+/*FONTS*/
+/*CSS*/
+</style>
+</head>
+<body>
+<header class="top">
+<h1><i>Ma'aseh Shimshon</i><span class="he" lang="he" dir="rtl">מעשה שמשון</span></h1>
+<p>Moses Ḥayyim Luzzatto (Ramḥal) · Act 3, scenes 6–7</p>
+<button id="about-open" type="button">About this staging</button>
+</header>
+<main>
+<section class="play" aria-label="The stage">
+<div class="house" id="house">
+<canvas id="cv" role="img" aria-label="A paper theatre"></canvas>
+<button id="begin" type="button">Raise the curtain</button>
+</div>
+<div class="book" id="book">
+<p class="who" id="who"></p>
+<p class="he" id="he" lang="he" dir="rtl"></p>
+<p class="en" id="en"></p>
+<p class="refs" id="refs" hidden></p>
+</div>
+<div class="desk">
+<input id="seek" type="range" min="0" max="1000" value="0" step="1" aria-label="Place in the scene">
+<div class="keys">
+<span class="grp"><button id="prev" type="button" aria-label="Previous line" title="Previous line (left arrow)">←</button>
+<button id="play" type="button" title="Play or pause (space)">Play</button>
+<button id="next" type="button" aria-label="Next line" title="Next line (right arrow)">→</button></span>
+<span class="grp scenes" id="scenes" role="group" aria-label="Go to a scene"></span>
+<span class="grp"><label>Speed <select id="speed"><option value=".75">0.75</option><option value="1" selected>1</option><option value="1.25">1.25</option><option value="1.5">1.5</option><option value="2">2</option></select></label>
+<button id="sources" type="button" aria-pressed="false" title="Biblical references (S)">Sources</button>
+<button id="sound" type="button" aria-pressed="false" title="Sound (M)">Sound</button>
+<button id="motion" type="button" aria-pressed="true" title="Moving figures, or one still picture for each line">Motion</button></span>
+</div>
+</div>
+</section>
+<aside class="script" id="script" aria-label="The text of the scenes"></aside>
+</main>
+<dialog id="about" aria-labelledby="about-h">
+<h2 id="about-h">About this staging</h2>
+<h3>What is Ramḥal's</h3>
+<p>Every line that is spoken, the names of the speakers, and the directions shown in italics. They are the end of <i>Ma'aseh Shimshon</i>, which Ramḥal wrote in Padua in his youth: Act 3, scenes 6 and 7, 77 lines and the half-line that Samson says to his boy. His text ends at "let my soul die with the Philistines, all together!".</p>
+<h3>What is ours</h3>
+<ul>
+<li><b>The fall of the house.</b> Ramḥal does not show it. It follows Judges 16:30.</li>
+<li><b>The theatre.</b> Ramḥal wrote the play as an example for his book on rhetoric, <i>Leshon Limmudim</i>; how it looks on a stage is our idea. The painted wings, the change of scene in view of the audience and the footlights follow the habits of Italian theatres of his age; the drawing is new.</li>
+<li><b>The shadows in the prison.</b> In the text Samson is alone, and Desire and Delilah do not appear. The archer with an eagle's wings is Desire as Ramḥal describes him before Act 1. The woman with a sleeper on her knees recalls Act 3, scene 5, where Samson sleeps on Delilah's knees and is shaved. The shears, the red glow in her breast and the thorns on the wall are small pictures of words in the lines or in that scene.</li>
+<li><b>The mill, the fetters and the shorn head</b> come from Judges 16:19–21. The cloth over the eyes and the broken fetter in the rubble are ours.</li>
+<li><b>Gestures, light, dress and sound,</b> what the guests do at the tables (they drink, laugh, point and take fright), the guests on the roof (after Judges 16:27), and the boy's leaving before the end. Ramḥal does not say what becomes of the boy.</li>
+<li><b>The idol.</b> The feast for Dagon is in Judges 16:23. The half-fish form follows a tradition that Radak reports on 1 Samuel 5:4.</li>
+</ul>
+<h3>The text</h3>
+<p>Hebrew: the edition of Simon Ginzburg (Tel Aviv, 1927), from <a href="https://benyehuda.org/read/7800">Project Ben-Yehuda</a>. English translation: Open Seforim. The reader has the whole play, with the editor's notes: <a href="https://openseforim.org/maaseh-shimshon/part-06.html">this part in the reader</a>.</p>
+<h3>Keys</h3>
+<p><kbd>Space</kbd> play or pause · <kbd>←</kbd> <kbd>→</kbd> previous or next line · <kbd>1</kbd>–<kbd>4</kbd> scenes · <kbd>S</kbd> sources · <kbd>M</kbd> sound</p>
+<form method="dialog"><button>Close</button></form>
+</dialog>
+<footer>Text ed. S. Ginzburg, 1927, via <a href="https://benyehuda.org/read/7800">Project Ben-Yehuda</a>. English translation: <a href="https://openseforim.org/maaseh-shimshon/part-06.html">Open Seforim</a>. Code: MIT; translation and staging: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. <a href="https://github.com/EzraBrand/ramhal-stage">Code on GitHub</a>.</footer>
+<script>
+'use strict';
+/*SCRIPT-DATA*/
+/*ART*/
+/*SAMSON*/
+/*STAGE*/
+/*SOUND*/
+/*PLAYER*/
+</script>
+</body>
+</html>

@@ -1,0 +1,1151 @@
+[
+ {
+  "kind": "scene",
+  "scene": 6,
+  "he": "חלק ו",
+  "en": "Scene 6",
+  "refs": []
+ },
+ {
+  "kind": "stage",
+  "scene": 6,
+  "he": "שמשון בבית האסורים.",
+  "en": "Samson in the prison house.",
+  "refs": [
+   "Judg 16:21"
+  ]
+ },
+ {
+  "kind": "speaker",
+  "scene": 6,
+  "he": "שמשון",
+  "en": "Samson",
+  "refs": []
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "אוּלָם רְדָה אֶל יַרְכְּתֵי בוֹר, חֵשֶׁק,",
+  "en": "But go down to the depths of the pit, Desire,",
+  "refs": [
+   "Isa 14:15"
+  ],
+  "n": 1,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "יֹאכַל לָעַד בַּדֶּיךָ בְּכוֹר-מָוֶת,",
+  "en": "let the firstborn of death devour your limbs for ever,",
+  "refs": [
+   "Job 18:13"
+  ],
+  "n": 2,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "עַל נְוֶךָ גָפְרִית יְזֹרֶה סֶלָה.",
+  "en": "let brimstone be scattered on your dwelling, selah.",
+  "refs": [
+   "Job 18:15"
+  ],
+  "n": 3,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "יוּשַׁת חֹשֶׁךְ סִתְרֶךָ,",
+  "en": "Let darkness be made your hiding place,",
+  "refs": [
+   "Ps 18:12"
+  ],
+  "n": 4,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "תֵּשֵׁב מַחְשַׁכֵּי אֶרֶץ עֵיפָתָה,",
+  "en": "dwell in the dark places of the earth, a land of gloom;",
+  "refs": [
+   "Ps 74:20",
+   "Job 10:22"
+  ],
+  "n": 5,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "תִּפֹּל קַשְׁתֶּךָ וִימִנְךָ יַחַד,",
+  "en": "let your bow fall, and your right hand with it,",
+  "refs": [
+   "Ezek 39:3"
+  ],
+  "n": 6,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "וּשְׂמֹאלְךָ עִם חִצֶּיהָ נִשְׁבָּרֶת.",
+  "en": "and your left hand, with its arrows, broken.",
+  "refs": [
+   "Ezek 39:3"
+  ],
+  "n": 7,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "אָרוּר יְהִי הַיּוֹם אוֹתְךָ יָדָעְתִּי,",
+  "en": "Cursed be the day that I knew you,",
+  "refs": [
+   "Jer 20:14"
+  ],
+  "n": 8,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "יוֹם כִּי צְבִי אִשָּׁה עֵינַי בָּחָרוּ!",
+  "en": "the day that my eyes chose the beauty of a woman!",
+  "refs": [],
+  "n": 9,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "יְהִי נְוֵה תַנִים וּמִדְבַּר חֹרֶב",
+  "en": "Let it become a haunt of jackals and a parched wilderness,",
+  "refs": [
+   "Isa 34:13"
+  ],
+  "n": 10,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "נַחַל שׁוֹרֵק, מְקוֹם קִמּוֹשׁ וָחוֹחַ!",
+  "en": "the valley of Sorek, a place of nettles and thorns!",
+  "refs": [
+   "Judg 16:4",
+   "Isa 34:13"
+  ],
+  "n": 11,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "תִּבְלַע אֶרֶץ אוֹתָךְ, בַּת בְּלִיָּעַל,",
+  "en": "May the earth swallow you, daughter of worthlessness,",
+  "refs": [
+   "Num 16:32",
+   "1 Sam 1:16"
+  ],
+  "n": 12,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "הוֹי דְלִילָה בוֹגָדֶת!",
+  "en": "woe, Delilah, traitress!",
+  "refs": [],
+  "n": 13,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "תִּשְׁכֹּן עֲנָנָה עַל הַיּוֹם רָאִיתִי",
+  "en": "Let a cloud dwell upon the day I saw",
+  "refs": [
+   "Job 3:5"
+  ],
+  "n": 14,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "אוֹתָךְ, יוֹם כִּי יָפְיֵךְ בּוֹגֵד חָמָדְתִּי,",
+  "en": "you, the day I desired your treacherous beauty,",
+  "refs": [],
+  "n": 15,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "יוֹם כִּי לָקַח לִבִּי זִיו עַפְעַפָּיִךְ,",
+  "en": "the day the radiance of your eyelids took my heart,",
+  "refs": [
+   "Prov 6:25"
+  ],
+  "n": 16,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "יוֹם חֵלֶק שְׂפָתַיִךְ הִדִּיחָנִי!",
+  "en": "the day the smoothness of your lips led me astray!",
+  "refs": [
+   "Prov 7:21"
+  ],
+  "n": 17,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "הִנֵּה חֹשֶׁךְ יְהִי יוֹם הֶאֱמַנְתִּי",
+  "en": "See, let that day be darkness when I trusted",
+  "refs": [
+   "Job 3:4"
+  ],
+  "n": 18,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "דִּבְרֵי תַרְמִיתֵך כֶּאֱמוּנָה אֹמֶן,",
+  "en": "your words of deceit as faithfulness and truth,",
+  "refs": [
+   "Isa 25:1"
+  ],
+  "n": 19,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "אָז כִּי לִבֵּךְ לִי אֵשׁ בוֹעֵר הֶרְאֵית,",
+  "en": "when you showed me your heart a burning fire,",
+  "refs": [],
+  "n": 20,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "בּוֹ תַעֲמֹדְנָה כָּל תּוֹעֵבוֹת יָחַד,",
+  "en": "in which all abominations stand together,",
+  "refs": [],
+  "n": 21,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "אָז כִּי הֵרַךְ לִבִּי יְלִיד הָרֶשַׁע",
+  "en": "when the child of wickedness softened my heart",
+  "refs": [
+   "Job 23:16"
+  ],
+  "n": 22,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "וְאֶת סוֹדִי לָךְ, בּוֹגֶדֶת, הִגַּדְתִּי,",
+  "en": "and I told you my secret, traitress,",
+  "refs": [],
+  "n": 23,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "אָז כִּי לְרֹאשִׁי קִדַּמְתְּ בִּרְכַּיִם",
+  "en": "when you set knees ready for my head",
+  "refs": [
+   "Job 3:12"
+  ],
+  "n": 24,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "וַעֲלֵיהֶם שָׁכַבְתִּי וָאִישָׁנָה!",
+  "en": "and upon them I lay down and slept!",
+  "refs": [
+   "Job 3:13"
+  ],
+  "n": 25,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "אַךְ מָה אֹמַר? הֵן אָנֹכִי חָטָאתִי",
+  "en": "But what shall I say? See, it is I who have sinned",
+  "refs": [
+   "2 Sam 24:17"
+  ],
+  "n": 26,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "אֶל צוּר אֲשֶׁר נוֹתֵן לַיָּעֵף כֹּחַ,",
+  "en": "against the Rock who gives strength to the weary,",
+  "refs": [
+   "Isa 40:29"
+  ],
+  "n": 27,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "וּבְחֵיק נְצוּרַת-לֵב אוֹתוֹ שָׁכָחְתִּי.",
+  "en": "and in the bosom of a woman of wily heart I forgot him.",
+  "refs": [
+   "Prov 7:10"
+  ],
+  "n": 28,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "שִׂמְחוּ, פְּלִשְׁתִּים, כִּי לָכֶם לִשְׂמֹחַ,",
+  "en": "Rejoice, Philistines, for you have cause to rejoice,",
+  "refs": [],
+  "n": 29,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "כִּי זְרוֹעִי נִשְׁבַּר כְּשֶׁבֶר נֵבֶל.",
+  "en": "for my arm is broken as a jar is broken.",
+  "refs": [
+   "Isa 30:14"
+  ],
+  "n": 30,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "בִּלְחִי הַחֲמוֹר אֶלֶף אִישׁ הִכִּיתִי,",
+  "en": "With the jawbone of the ass I struck a thousand men,",
+  "refs": [
+   "Judg 15:16"
+  ],
+  "n": 31,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "וּבְאֵין מַרְפֵּא בְּחֵיק אִשָּׁה חָלִיתִי.",
+  "en": "and in the bosom of a woman I fell sick, with no healing.",
+  "refs": [
+   "2 Chr 36:16"
+  ],
+  "n": 32,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "אָמְנָם לֹא דָגוֹן הוּא כִי הֲדִימָנִי,",
+  "en": "Yet it is not Dagon who has cut me off,",
+  "refs": [
+   "Judg 16:23"
+  ],
+  "n": 33,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "אַךְ אֱלֹהֵי אָבִי – כִּי בוֹ מָרָדְתִּי,",
+  "en": "but the God of my father — for against him I rebelled,",
+  "refs": [],
+  "n": 34,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "צוּרִי יְשׁוּעָתִי – כִּי בוֹ בָגָדְתִּי.",
+  "en": "my Rock, my salvation — for against him I dealt treacherously.",
+  "refs": [
+   "Ps 89:27"
+  ],
+  "n": 35,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "הֵאָנֵק דֹּם, לִבִּי! לָמָּה תִּצְעָקָה",
+  "en": "Groan in silence, my heart! Why do you cry out",
+  "refs": [
+   "Ezek 24:17"
+  ],
+  "n": 36,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "בְרָעָתֶךָ, וְאַתָּה הֲסִבּוֹתָ?",
+  "en": "in your evil, when you yourself brought it about?",
+  "refs": [
+   "1 Sam 22:22"
+  ],
+  "n": 37,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "לַשָׁוְא תִּבְכֶּה, וִישׁוּעָתְךָ רָחָקָה,",
+  "en": "In vain you weep, and your salvation is far,",
+  "refs": [],
+  "n": 38,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 6,
+  "he": "כִּי פִרְיְךָ זֶה – אֲשֶׁר הֲרֵעוֹתָ!",
+  "en": "for this is your fruit — that you have done evil!",
+  "refs": [],
+  "n": 39,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "scene",
+  "scene": 7,
+  "he": "חלק ז",
+  "en": "Scene 7",
+  "refs": []
+ },
+ {
+  "kind": "stage",
+  "scene": 7,
+  "he": "פלשתים עושים משתה",
+  "en": "The Philistines hold a feast",
+  "refs": []
+ },
+ {
+  "kind": "speaker",
+  "scene": 7,
+  "he": "[פלשתים]",
+  "en": "⟨Philistines⟩",
+  "refs": []
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "עַתָּה נָגִילָה, נִשְׂמְחָה גַם יָחַד!",
+  "en": "Now let us exult, let us rejoice together!",
+  "refs": [
+   "Ps 118:24"
+  ],
+  "n": 40,
+  "speaker": {
+   "he": "[פלשתים]",
+   "en": "⟨Philistines⟩"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "כִּי נִתַּן בְיָדֵינוּ",
+  "en": "For into our hands has been given",
+  "refs": [
+   "Judg 16:23"
+  ],
+  "n": 41,
+  "speaker": {
+   "he": "[פלשתים]",
+   "en": "⟨Philistines⟩"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "זֶה שִׁמְשׁוֹן אוֹיְבֵנוּ.",
+  "en": "this Samson, our enemy.",
+  "refs": [
+   "Judg 16:23"
+  ],
+  "n": 42,
+  "speaker": {
+   "he": "[פלשתים]",
+   "en": "⟨Philistines⟩"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "קִרְאוּ נָא לְשִׁמְשׁוֹן וִישַׂחֵק לָנוּ!",
+  "en": "Call Samson, pray, and let him make sport for us!",
+  "refs": [
+   "Judg 16:25"
+  ],
+  "n": 43,
+  "speaker": {
+   "he": "[פלשתים]",
+   "en": "⟨Philistines⟩"
+  }
+ },
+ {
+  "kind": "speaker",
+  "scene": 7,
+  "he": "שליח",
+  "en": "An envoy",
+  "refs": []
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "שִׁמְשׁוֹן, בּוֹא! הַסְּרָנִים קְרָאוּךָ.",
+  "en": "Samson, come! The lords have called you.",
+  "refs": [],
+  "n": 44,
+  "speaker": {
+   "he": "שליח",
+   "en": "An envoy"
+  }
+ },
+ {
+  "kind": "stage",
+  "scene": 7,
+  "he": "(יביאו שמשון)",
+  "en": "(They bring Samson)",
+  "refs": [
+   "Judg 16:25"
+  ]
+ },
+ {
+  "kind": "speaker",
+  "scene": 7,
+  "he": "פלשתים",
+  "en": "Philistines",
+  "refs": []
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "יַעֲמֹד נָא בֵין הָעַמּוּדִים אֵלֶּה!",
+  "en": "Let him stand, pray, between these pillars!",
+  "refs": [
+   "Judg 16:25"
+  ],
+  "n": 45,
+  "speaker": {
+   "he": "פלשתים",
+   "en": "Philistines"
+  }
+ },
+ {
+  "kind": "speaker",
+  "scene": 7,
+  "he": "שמשון",
+  "en": "Samson",
+  "refs": []
+ },
+ {
+  "kind": "spoken",
+  "scene": 7,
+  "he": "אָנָא הֲמִישֵׁנִי וְאֶשָּׁעֵנָה",
+  "en": "I beg you, let me feel them, and I will lean",
+  "refs": [
+   "Judg 16:26"
+  ],
+  "dirHe": "(לנערו)",
+  "dirEn": "(To his boy)",
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "עַתָּה עַל עַמּוּדֵי מְכוֹן הַבָּיִת.",
+  "en": "now on the pillars on which the house is set.",
+  "refs": [
+   "Judg 16:26",
+   "Judg 16:29"
+  ],
+  "n": 46,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "stage",
+  "scene": 7,
+  "he": "(ימישהו)",
+  "en": "(He lets him feel them)",
+  "refs": [
+   "Judg 16:26"
+  ]
+ },
+ {
+  "kind": "speaker",
+  "scene": 7,
+  "he": "שמשון",
+  "en": "Samson",
+  "refs": []
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "זָכְרָה, אֱלֹהֵי, נָא אֲשֶׁר שָׁפַטתִּי",
+  "en": "Remember, my God, pray, that I judged",
+  "refs": [
+   "Judg 16:28"
+  ],
+  "n": 47,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "עֶשְׂרִים שָׁנָה אֶת יִשְׂרָאֵל עַמֶּךָ",
+  "en": "Israel your people twenty years,",
+  "refs": [
+   "Judg 16:31"
+  ],
+  "n": 48,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "וְהַחֲזֵק עֻזִּי נָא אַךְ הַפָּעַם,",
+  "en": "and strengthen my might, pray, only this once,",
+  "refs": [
+   "Judg 16:28"
+  ],
+  "n": 49,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "עַד כִּי נִקְמַת אַחַת מֵעֵינַי עַתָּה",
+  "en": "so that vengeance for one of my eyes now",
+  "refs": [],
+  "n": 50,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "אִנָּקְמָה מִנִּי פְּלִשְׁתִּים אֵלֶּה",
+  "en": "I may take on these Philistines.",
+  "refs": [
+   "Judg 16:28"
+  ],
+  "n": 51,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "stage",
+  "scene": 7,
+  "he": "(יהפוך פניו אל הפלשתים)",
+  "en": "(He turns his face toward the Philistines)",
+  "refs": []
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "לָמָּה לִי חַיִּים? לָמָּה?",
+  "en": "Why should I live? Why?",
+  "refs": [
+   "Gen 27:46"
+  ],
+  "n": 52,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "הִנֵּה יְמוֹתֵי לִי חֳרָבוֹת שָׁבוּ,",
+  "en": "See, my days have turned to ruins for me,",
+  "refs": [],
+  "note": "In the 1927 edition (p. 48) this line has a call of Ginzburg's note 62, which is not in the typed text and so has no number here. The note (p. 52 of the edition) says: \"That is: my days have become to me like the ruins of a house.\" The English follows it.",
+  "n": 53,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "אַף כָּל רְגָעַי – בִּעוּתֵי אֱלוֹהַּ.",
+  "en": "and all my moments — the terrors of God.",
+  "refs": [
+   "Job 6:4"
+  ],
+  "n": 54,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "לִפְנֵי לַחְמִי הֵן אַנְחָתִי תָּבוֹאָה,",
+  "en": "See, my sighing comes before my bread,",
+  "refs": [
+   "Job 3:24"
+  ],
+  "n": 55,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "נִתְּכוּ שַׁאֲגוֹתַי כַּמָּיִם.",
+  "en": "my roarings are poured out like water.",
+  "refs": [
+   "Job 3:24"
+  ],
+  "n": 56,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "כֵּן אֲחַכֶּה לַמָּוֶת,",
+  "en": "So I wait for death,",
+  "refs": [
+   "Job 3:21"
+  ],
+  "n": 57,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "מִמַּטְמוֹנִים אֶחְפֹּר אִם אֶמְצָאֶנּוּ,",
+  "en": "I dig for it more than for hidden treasure, if I may find it,",
+  "refs": [
+   "Job 3:21"
+  ],
+  "n": 58,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "כִּי אֶשְׁמְעָה צָרַי סָבִיב יִתֵּנוּ",
+  "en": "for I hear my foes round about raise",
+  "refs": [],
+  "n": 59,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "עָלַי בּקוֹלָם וְאֵין לִי מוֹשִׁיעַ.",
+  "en": "their voice against me, and I have none to save me.",
+  "refs": [
+   "Jer 12:8",
+   "Deut 22:27"
+  ],
+  "n": 60,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "אָמְנָם זְרוֹעִי לִי תַצְמִיחַ יֶשַׁע,",
+  "en": "Yet my own arm will bring forth salvation for me,",
+  "refs": [
+   "Isa 63:5",
+   "Isa 45:8"
+  ],
+  "n": 61,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "כִּי אֶת נַפְשִׁי אָמִיתָה –",
+  "en": "for I will put my soul to death —",
+  "refs": [],
+  "n": 62,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "יַעַן חַיֵּי הַשְּׁקֵט וָבֶטַח",
+  "en": "since a life of quiet and trust",
+  "refs": [
+   "Isa 32:17"
+  ],
+  "n": 63,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "אֶתֵּן לְלִבִּי אִם אֲמוֹתְתֵהוּ –",
+  "en": "I will give to my heart if I put it to death —",
+  "refs": [],
+  "n": 64,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "אָנֹכִי אֶעֱשֶׂה!",
+  "en": "I will do it!",
+  "refs": [],
+  "n": 65,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "כִּי אִם כֹּחִי אִבַּדְתִּי,",
+  "en": "For though I have lost my strength,",
+  "refs": [],
+  "n": 66,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "לֹא אִבַּדְתִּי לִבִּי-לֹא, לֹא אִבַּדְתִּי",
+  "en": "I have not lost my heart — no, I have not lost",
+  "refs": [],
+  "n": 67,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "רוּחִי נְדִיבָה, מֵאָז סְמְכָתְנִי!",
+  "en": "my willing spirit, that has upheld me from of old!",
+  "refs": [
+   "Ps 51:14"
+  ],
+  "n": 68,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "אָמִית נַפְשִׁי כִּי אָז אֶהְיֶה רוֹגֵעַ.",
+  "en": "I will put my soul to death, for then I will be at rest.",
+  "refs": [],
+  "n": 69,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "חַיַּי-תְּמוּתָה, כִּי נַפְשִׁי נִבְהָלָה,",
+  "en": "My life is a dying, for my soul is dismayed,",
+  "refs": [
+   "Ps 6:4"
+  ],
+  "n": 70,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "יָמַי נִזְעָכוּ וְרוּחִי חֻבָּלָה.",
+  "en": "my days are extinguished, and my spirit is broken.",
+  "refs": [
+   "Job 17:1"
+  ],
+  "n": 71,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "אֶת מִשְׁבְּרֵי לִבִּי אֲנִי אַכְרִיעַ,",
+  "en": "The breakers of my heart I will bring down,",
+  "refs": [],
+  "n": 72,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "אֶלְבַּשׁ גְּבוּרָה וְנַפְשׁי אָמִיתָה,",
+  "en": "I will put on might, and put my soul to death,",
+  "refs": [],
+  "n": 73,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "אָמוּת כְּמוֹ גִבּוֹר וְאָז אַרְגִיעַ,",
+  "en": "I will die like a hero, and then I will be at rest,",
+  "refs": [],
+  "n": 74,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "אֶחְיֶה בְמוֹתִי וּכְאֵבִי אַשְׁבִּיתָה,",
+  "en": "I will live in my death and put an end to my pain,",
+  "refs": [],
+  "n": 75,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "אָמוּת, מָוֶת לֹא אָגוּר, אֶשְׂחַק לְפָחַד –",
+  "en": "I will die, I fear not death, I laugh at fear —",
+  "refs": [
+   "Job 39:22"
+  ],
+  "n": 76,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ },
+ {
+  "kind": "verse",
+  "scene": 7,
+  "he": "תָּמֹת נַפְשִׁי עִם פְּלִשְׁתִּים גַּם יָחַד!",
+  "en": "let my soul die with the Philistines, all together!",
+  "refs": [
+   "Judg 16:30"
+  ],
+  "n": 77,
+  "speaker": {
+   "he": "שמשון",
+   "en": "Samson"
+  }
+ }
+]
